@@ -1,0 +1,35 @@
+
+@media only screen and (max-width:555px){
+  .header-content{
+   flex-wrap: nowrap;
+  }
+}
+@media only screen and (max-width:600px){
+  .button-1{
+    flex-direction: column;
+  }
+  .button-1 input{
+    width: 100%;
+  }
+  .button-1 button{
+    width: 50%;
+    margin: 0 auto;
+  }
+}
+
+@media only screen and (min-width:892px){
+  header{
+    padding: 10px 80px;
+  }
+}
+
+@media only screen and (min-width:1300px){
+  header{
+    padding: 10px 140px;
+  }
+  .features-cards{
+    display: flex;
+    gap: 20px;
+  }
+
+}
